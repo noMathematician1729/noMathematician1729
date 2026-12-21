@@ -13,11 +13,34 @@
 
 ## 🛠️ Tools I've worked with
 
-<picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://go-skill-icons.vercel.app/api/icons?i=python%2Ccpp%2Cjavascript%2Ctypescript%2Csolidity%2Cpytorch%2Copencv%2Clangchain%2Collama%2Creact%2Cnodejs%2Cexpressjs%2Cfastapi%2Cpostgresql%2Cmongodb%2Csqlite%2Cros%2Cmatlab%2Cdocker%2Cgit%2Clinux%2Cpostman%2Cvscode%2Chtml%2Ccss&amp;perline=13&amp;theme=dark">
-    <source media="(prefers-color-scheme: light)" srcset="https://go-skill-icons.vercel.app/api/icons?i=python%2Ccpp%2Cjavascript%2Ctypescript%2Csolidity%2Cpytorch%2Copencv%2Clangchain%2Collama%2Creact%2Cnodejs%2Cexpressjs%2Cfastapi%2Cpostgresql%2Cmongodb%2Csqlite%2Cros%2Cmatlab%2Cdocker%2Cgit%2Clinux%2Cpostman%2Cvscode%2Chtml%2Ccss&amp;perline=13&amp;theme=light">
-    <img width="800" src="https://go-skill-icons.vercel.app/api/icons?i=python,cpp,javascript,typescript,solidity,pytorch,opencv,langchain,ollama,react,nodejs,expressjs,fastapi,postgresql,mongodb,sqlite,ros,matlab,docker,git,linux,postman,vscode,html,css&amp;perline=13&amp;theme=dark" alt="Python, C++, JavaScript, TypeScript, Solidity, PyTorch, OpenCV, LangChain, Ollama, React, Node.js, Express, FastAPI, PostgreSQL, MongoDB, SQLite, ROS, MATLAB, Docker, Git, Linux, Postman, VS Code, HTML, and CSS">
-  </picture>
+<p align="center">
+  <img src="assets/python-auto.svg" width="48" alt="Python">
+  <img src="assets/cpp.svg" width="48" alt="C++">
+  <img src="assets/javascript.svg" width="48" alt="JavaScript">
+  <img src="assets/typescript.svg" width="48" alt="TypeScript">
+  <img src="assets/solidity.svg" width="48" alt="Solidity">
+  <img src="assets/pytorch-auto.svg" width="48" alt="PyTorch">
+  <img src="assets/opencv-auto.svg" width="48" alt="OpenCV">
+  <img src="assets/langchain-auto.svg" width="48" alt="LangChain">
+  <img src="assets/ollama-auto.svg" width="48" alt="Ollama">
+  <img src="assets/react-auto.svg" width="48" alt="React">
+  <img src="assets/nodejs-auto.svg" width="48" alt="Node.js">
+  <img src="assets/expressjs-auto.svg" width="48" alt="Express">
+  <img src="assets/fastapi.svg" width="48" alt="FastAPI">
+  <br>
+  <img src="assets/postgresql-auto.svg" width="48" alt="PostgreSQL">
+  <img src="assets/mongodb.svg" width="48" alt="MongoDB">
+  <img src="assets/sqlite.svg" width="48" alt="SQLite">
+  <img src="assets/ros-auto.svg" width="48" alt="ROS">
+  <img src="assets/matlab-auto.svg" width="48" alt="MATLAB">
+  <img src="assets/docker-auto.svg" width="48" alt="Docker">
+  <img src="assets/git-auto.svg" width="48" alt="Git">
+  <img src="assets/linux-auto.svg" width="48" alt="Linux">
+  <img src="assets/postman.svg" width="48" alt="Postman">
+  <img src="assets/vscode-auto.svg" width="48" alt="VS Code">
+  <img src="assets/html.svg" width="48" alt="HTML">
+  <img src="assets/css.svg" width="48" alt="CSS">
+</p>
 
 ---
 
